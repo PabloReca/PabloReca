@@ -1,3 +1,4 @@
-## Hello World 👋 It's Pablo!
+# SRE & Platform Engineer | Software Engineering
 
-I'm SRE
+Platform Engineer bridging the gap between software engineering and infrastructure.
+Focused on building scalable cloud platforms, distributed systems and automation across AWS and Azure.
